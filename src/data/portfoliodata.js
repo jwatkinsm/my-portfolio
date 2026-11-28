@@ -1,3 +1,10 @@
+import socialDashboardImage from '../assets/social-dashboard.svg';
+import quizStudioImage from '../assets/little-quiz-studio.svg';
+import paintAndDrawImage from '../assets/paint-and-draw.svg';
+import pokedexImage from '../assets/pokedex-app.svg';
+import wolfpackImage from '../assets/wild-wolfpack-foundation.svg';
+import passwordManagerImage from '../assets/password-manager.svg';
+
 export const projects = [
   {
     id: 'social-dashboard',
@@ -5,10 +12,7 @@ export const projects = [
     category: 'Web',
     tech: ['JavaScript', 'Node.js', 'Express', 'HTML', 'CSS'],
     summary: 'A Node.js dashboard that combines sample and live social feed data, displays engagement metrics, and provides platform and sentiment analytics.',
-    images: [
-      'https://placehold.co',
-      'https://placehold.co',
-    ],
+    images: [socialDashboardImage],
     repoUrl: 'https://github.com/jwatkinsm/app-aggetator',
   },
 {
@@ -17,10 +21,7 @@ export const projects = [
     category: 'Web',
     tech: ['TypeScript', 'Vite', 'CSS', 'Jest', 'ESLint'],
     summary: 'A browser-based quiz and survey builder with typed form models, reusable question types, local storage, partial-credit scoring, and downloadable responses.',
-    images: [
-      'https://placehold.co',
-      'https://placehold.co',
-    ],
+    images: [quizStudioImage],
     repoUrl: 'https://github.com/jwatkinsm/quiz-typescript',
   },
   {
@@ -29,10 +30,7 @@ export const projects = [
     category: 'Mobile',
     tech: ['Kotlin', 'Jetpack Compose', 'Material 3', 'Android Canvas', 'MediaStore'],
     summary: 'An Android drawing app with custom canvas strokes, preset and custom colors, brush and eraser controls, undo and redo, and PNG export to the device gallery.',
-    images: [
-      'https://placehold.co',
-      'https://placehold.co',
-    ],
+    images: [paintAndDrawImage],
     repoUrl: 'https://github.com/jwatkinsm/paintanddrawkotlin',
   },
     {
@@ -41,10 +39,7 @@ export const projects = [
         category: 'Web',
         tech: ['JavaScript', 'HTML', 'CSS', 'PokeAPI'],
         summary: 'A searchable Pokemon directory that loads PokeAPI data and filters entries across generations, with dedicated detail views for individual Pokemon.',
-        images: [
-        'https://placehold.co',
-        'https://placehold.co',
-        ],
+        images: [pokedexImage],
         repoUrl: 'https://github.com/jwatkinsm/pokedex-app',
     },
     {
@@ -53,10 +48,7 @@ export const projects = [
         category: 'Web',
         tech: ['HTML', 'CSS', 'Font Awesome'],
         summary: 'A responsive informational website for a fictional wolf research and conservation nonprofit, covering research, sanctuary, donations, and conservation.',
-        images: [
-            'https://placehold.co',
-            'https://placehold.co',
-        ],
+        images: [wolfpackImage],
         repoUrl: 'https://github.com/jwatkinsm/wild-wolfpack-reseach-foundation',
     },
     {
@@ -65,10 +57,7 @@ export const projects = [
         category: 'Mobile',
         tech: ['Kotlin', 'Jetpack Compose'],
         summary: 'A secure password manager for Android with encryption, biometric authentication, and seamless integration with the device\'s keychain.',
-        images: [
-            'https://placehold.co',
-            'https://placehold.co',
-        ],
+        images: [passwordManagerImage],
         repoUrl: 'https://github.com/jwatkinsm/kotlin_pratice/tree/master/password_manager_final',
     }
 ];
