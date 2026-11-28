@@ -78,5 +78,23 @@ export const achievements = [
     year: '2026',
     title: 'Full-Stack Web Development Module',
     detail: 'Built responsive web applications using React, Node.js, and automated testing suites.',
+  },
+  {
+    id: 'ach-2',
+    year: '2026',
+    title: 'Modern Android Development Projects',
+    detail: 'Developed Kotlin applications with Jetpack Compose, custom canvas interactions, Material 3 interfaces, and Android storage APIs.',
+  },
+  {
+    id: 'ach-3',
+    year: '2026',
+    title: 'TypeScript Application Engineering',
+    detail: 'Created typed browser applications with Vite, reusable modules, browser storage, automated Jest tests, and ESLint validation.',
+  },
+  {
+    id: 'ach-4',
+    year: '2024',
+    title: 'API-Driven Web Development',
+    detail: 'Built a PokeAPI-powered Pokedex with generation filtering, search, responsive layouts, and dynamic Pokemon detail views.',
   }
 ];
