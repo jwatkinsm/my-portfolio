@@ -13,7 +13,7 @@ To run the app locally:
 
 I built this portfolio to strengthen my front-end development skills, practice organizing a React application, and create a clear presentation of the projects and technologies I have learned.
 
-[Software Demo Video](http://youtube.link.goes.here) — add the published 4–5 minute walkthrough before submission.
+[Software Demo Video] [https://youtu.be/eB2EHr1oBVs](https://youtu.be/eB2EHr1oBVs)
 
 # Web Pages
 
@@ -42,6 +42,14 @@ The header and footer provide links to my GitHub and LinkedIn profiles. The navi
 * [MDN Web Docs](https://developer.mozilla.org/)
 * [GitHub Pages Documentation](https://docs.github.com/en/pages)
 * [GitHub Actions Documentation](https://docs.github.com/en/actions)
+
+# AI Disclousure
+
+I used AI tools as a learning and reference resource during this project. I used them mainly to brainstorm design ideas, clarify syntax questions, review logic, API data retrieiving and point me toward useful documentation when I got stuck.
+
+When I received suggestions, I did not rely on them blindly. I reviewed the ideas carefully, rewrote code in my own style, adjusted variable and method names to match my project, and made sure the final solution fit naturally into my existing structure.
+
+Using AI in this way helped me better understand programming concepts while still making sure I could explain the code, justify my design choices, and demonstrate my understanding during the video walkthrough.
 
 # Future Work
 
