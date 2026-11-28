@@ -5,11 +5,31 @@ export default function App() {
   return (
     <div>
       <nav className="navbar">
-        <span className="logo">Josh Watkins Dev Portfolio</span>
-        <div className="nav-links">
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
-          <a href="#achievements">Achievements</a>
+        <span className="logo">Josh Watkins Dev</span>
+        <div className="navbar-right">
+          <div className="nav-links">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+          </div>
+          <div className="social-links" aria-label="Social profiles">
+            <a
+              href="https://github.com/jwatkinsm"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+            >
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/in/joshua-watkins-383124140/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+            >
+              LinkedIn
+            </a>
+          </div>
         </div>
       </nav>
 
@@ -70,6 +90,28 @@ export default function App() {
           </div>
         </section>
       </main>
+
+      <footer className="footer">
+        <p>&copy; {new Date().getFullYear()} Joshua Watkins</p>
+        <div className="social-links footer-social-links" aria-label="Social profiles">
+          <a
+            href="https://github.com/jwatkinsm"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/joshua-watkins-383124140/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="LinkedIn"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </footer>
     </div>
   );
 }
