@@ -4,12 +4,14 @@
   padding: 0;
 }
 
+/* Use a neutral system font stack for consistent rendering across devices. */
 body {
   font-family: system-ui, -apple-system, sans-serif;
   color: #0f172a;
   line-height: 1.6;
 }
 
+/* Keep navigation visible while users move through the portfolio sections. */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -130,6 +132,7 @@ body {
   font-size: 0.85rem;
 }
 
+/* Stack the About content and skills card on smaller screens. */
 @media (max-width: 700px) {
   .about-grid {
     grid-template-columns: 1fr;
@@ -174,6 +177,7 @@ body {
   gap: 1.5rem;
 }
 
+/* Cards use a subtle lift and shadow to communicate that they open project details. */
 .project-card {
   border: 1px solid #e2e8f0;
   border-radius: 10px;
@@ -220,6 +224,7 @@ body {
   border-radius: 4px;
 }
 
+/* The fixed backdrop covers the viewport and keeps the project dialog above page content. */
 .modal-backdrop {
   position: fixed;
   inset: 0;
