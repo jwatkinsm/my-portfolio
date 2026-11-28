@@ -6,6 +6,7 @@ export function ProjectGallery() {
   const [activeProject, setActiveProject] = useState(null);
   const [imageIndex, setImageIndex] = useState(0);
 
+  // Filtering is derived from the selected category so the original project data stays unchanged.
   const categories = ['All', 'Web', 'Mobile', 'Tools'];
   const filteredProjects =
     selectedCategory === 'All'

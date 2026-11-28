@@ -5,6 +5,7 @@ import pokedexImage from '../assets/pokedex-app.svg';
 import wolfpackImage from '../assets/wild-wolfpack-foundation.svg';
 import passwordManagerImage from '../assets/password-manager.svg';
 
+// Keep portfolio content separate from the components so projects and achievements can be updated in one place.
 export const projects = [
   {
     id: 'social-dashboard',

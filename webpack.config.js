@@ -7,6 +7,7 @@ module.exports = {
     path: path.resolve(__dirname, 'dist'),
     filename: 'bundle.js',
     clean: true,
+    // Relative asset URLs allow the production build to work when hosted in a repository subdirectory.
     publicPath: './',
   },
   module: {

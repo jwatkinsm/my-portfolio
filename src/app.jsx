@@ -4,6 +4,7 @@ import { achievements } from './data/portfoliodata';
 export default function App() {
   return (
     <div>
+      {/* Shared navigation keeps the About, Projects, and Achievements sections one click away. */}
       <nav className="navbar">
         <span className="logo">Josh Watkins Dev</span>
         <div className="navbar-right">
